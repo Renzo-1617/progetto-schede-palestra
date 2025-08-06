@@ -1,0 +1,35 @@
+def formatta_data_live(self, event=None):
+    entry = self.nascita_entry
+    testo = entry.get().replace("-", "")  # Rimuovi i trattini inseriti in precedenza
+    nuova_stringa = ""
+    if len(testo) > 2:
+        nuova_stringa += testo[:2] + "-"
+        if len(testo) > 4:
+            nuova_stringa += testo[2:4] + "-"
+            nuova_stringa += testo[4:8]
+        else:
+            nuova_stringa += testo[2:4]
+    else:
+        nuova_stringa += testo
+    # Salva posizione del cursore
+    entry.delete(0, tk.END)
+    entry.insert(0, nuova_stringa)
+    pos = entry.index(tk.INSERT)
+    # Gestione posizione cursore intelligente
+    if event.keysym.lower() not in ["backspace", "delete"]:
+        if pos in [4, 7]:  # salto i trattini appena inseriti
+            pos += 1
+        try:
+            entry.icursor(pos)
+        except:
+            pass
+
+
+
+
+
+# Data di nascita
+        tk.Label(root, text="Data di nascita").grid(row=2, column=0, sticky='w')
+        self.nascita_entry = tk.Entry(root, width=15)
+        self.nascita_entry.grid(row=2, column=1, padx=0, pady=5)
+        self.nascita_entry.bind("<KeyRelease>", self.formatta_data_live)
