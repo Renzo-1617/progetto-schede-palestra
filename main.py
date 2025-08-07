@@ -30,9 +30,9 @@ class SchedaAllenamentoApp:
         sesso = self.sesso_combobox.get().strip()
         obiettivo = self.obiettivo_combobox.get().strip()
         tipo_scheda = self.titolo_combobox.get().strip()
-        peso = self.peso_entry.get().strip() or None
+        livello = self.livello_var.get().strip()
 
-        if not all([nome, sesso, obiettivo, tipo_scheda]):
+        if not all([nome, sesso, obiettivo, tipo_scheda, livello]):
             messagebox.showerror("Errore", "Compila tutti i campi richiesti prima di generare la scheda.")
             return
 
@@ -40,34 +40,36 @@ class SchedaAllenamentoApp:
             scheda = logica.genera_scheda(
                 sesso=sesso,
                 obiettivo=obiettivo,
-                tipo_scheda=tipo_scheda
+                tipo_scheda=tipo_scheda,
+                livello=livello
             )
         except Exception as e:
             messagebox.showerror("Errore", f"Errore nella generazione della scheda: {e}")
             return
-
+        
         # Pulisce le righe esistenti
         for row in self.entries:
             for e in row:
                 e.delete(0, tk.END)
 
-        print("ciao")
+        print("[PULITO]")
+
         # Inserisce i dati generati nella GUI
         for i, esercizio in enumerate(scheda):
             if i >= len(self.entries):
                 break
             row = self.entries[i]
             i+=1
-            print(f"Inserendo esercizio {i}: {esercizio}")
+            print(f"[ATTESA] Inserendo esercizio {i}: {esercizio}")
             if len(row) >= 6:
                 row[0].insert(0, esercizio.get("Nome", ""))
                 row[1].insert(0, esercizio.get("Numero", ""))
-                row[2].insert(0, esercizio.get("Muscoli", ""))
+                row[2].insert(0, esercizio.get("MuscoliCoinvolti", ""))
                 row[3].insert(0, esercizio.get("Serie", ""))
                 row[4].insert(0, esercizio.get("Ripetizioni", ""))
                 row[5].insert(0, esercizio.get("Recupero", ""))
             else:
-                print(f"Riga {i} ha solo {len(row)} colonne!")
+                print(f"[ATTENZIONE] Riga {i} ha solo {len(row)} colonne!")
 
 
     def __init__(self, root):
@@ -77,9 +79,13 @@ class SchedaAllenamentoApp:
 
         def on_attrezzo_selected(event, row_index):
             selected_name = event.widget.get()
-            numero = ATTREZZI_MAP.get(selected_name, "")
+            info = ATTREZZI_MAP.get(selected_name, {})
+            numero = info.get("Numero", "")
+            muscolo = info.get("MuscoliCoinvolti", "")
             self.entries[row_index][1].delete(0, tk.END)
             self.entries[row_index][1].insert(0, numero)
+            self.entries[row_index][2].delete(0, tk.END)
+            self.entries[row_index][2].insert(0, muscolo)
 
         # === Header info ===
         tk.Label(root, text="Nome Atleta").grid(row=0, column=0, sticky='w')
@@ -87,17 +93,17 @@ class SchedaAllenamentoApp:
         self.nome_entry.grid(row=0, column=1, padx=10, pady=5)
 
         #Data di Oggi
-        tk.Label(root, text="Data").grid(row=0, column=2, sticky='w')
-        self.data_entry = tk.Entry(root, width=15)
-        self.data_entry.grid(row=0, column=3, padx=10, pady=5)
+        tk.Label(root, text="Data").grid(row=2, column=2, sticky='w')
+        self.data_entry = tk.Entry(root, width=10)
+        self.data_entry.grid(row=2, column=3, padx=10, pady=5)
         self.data_entry.insert(0, str(date.today().strftime("%d-%m-%Y")))
 
         #Tiotlo Scheda (tipo di scheda e modo di allenamento) - Dipende da Obiettivo (più avanti)
         tk.Label(root, text="Titolo Scheda").grid(row=1, column=0, sticky='w')
-        self.titolo_combobox = ttk.Combobox(root, width=25, state="readonly")
-        self.titolo_combobox.grid(row=1, column=1, columnspan=3, padx=10, pady=5, sticky='w')
+        self.titolo_combobox = ttk.Combobox(root, width=20, state="readonly")
+        self.titolo_combobox.grid(row=1, column=1, columnspan=1, padx=10, pady=5, sticky='w')
 
-        # Obiettivo
+        #Obiettivo
         tk.Label(root, text="Obiettivo").grid(row=2, column=0, sticky='w')
         self.obiettivo_combobox = ttk.Combobox(root, values=[" ","condizioni generali", "definizione", "cardiocircolatorio", "incremento forza", "incremento massa", "recupero da infortunio", "personalizzata"])
         self.obiettivo_combobox.grid(row=2, column=1, padx=10, pady=5)
@@ -105,30 +111,30 @@ class SchedaAllenamentoApp:
         self.obiettivo_combobox.bind("<<ComboboxSelected>>", self.aggiorna_titoli_scheda)
         self.aggiorna_titoli_scheda()  # inizializza
 
-        # Sesso
-        tk.Label(root, text="Sesso").grid(row=2, column=2, sticky='w')
+        #Sesso
+        tk.Label(root, text="Sesso").grid(row=1, column=2, sticky='w')
         self.sesso_combobox = ttk.Combobox(root, values=[" ", "M", "F"], width=5, state="readonly")
-        self.sesso_combobox.grid(row=2, column=3, padx=10, pady=5)
+        self.sesso_combobox.grid(row=1, column=3, padx=10, pady=5)
         self.sesso_combobox.set(" ")  # valore di default
 
-        # Peso corporeo
-        tk.Label(root, text="Peso (kg)").grid(row=1, column=2, sticky='w')
-        self.peso_entry = tk.Entry(root, width=10)
-        self.peso_entry.grid(row=1, column=3, padx=10, pady=5)
+        #Cognome
+        tk.Label(root, text="Cognome Atleta").grid(row=0, column=2, sticky='w')
+        self.cognome_entry = tk.Entry(root, width=20)
+        self.cognome_entry.grid(row=0, column=3, padx=10, pady=5)
 
 
         # === Livello di difficoltà ===
         #tk.Label(root, text="Livello di Difficoltà").grid(row=4, column=0, sticky='w', pady=5)
 
         # Variabile per il livello di difficoltà
-        self.difficolta_var = tk.StringVar(value="Principiante")  # Imposta 'Principiante' come default
+        self.livello_var = tk.StringVar(value="Principiante")  # Imposta 'Principiante' come default
 
         # Radiobutton per il livello di difficoltà
-        r1 = tk.Radiobutton(root, text="Principiante", variable=self.difficolta_var, value="Principiante")
+        r1 = tk.Radiobutton(root, text="Principiante", variable=self.livello_var, value="Principiante")
         r1.grid(row=0, column=4, sticky='w')
-        r2 = tk.Radiobutton(root, text="Intermedio", variable=self.difficolta_var, value="Intermedio")
+        r2 = tk.Radiobutton(root, text="Intermedio", variable=self.livello_var, value="Intermedio")
         r2.grid(row=1, column=4, sticky='w')
-        r3 = tk.Radiobutton(root, text="Avanzato", variable=self.difficolta_var, value="Avanzato")
+        r3 = tk.Radiobutton(root, text="Avanzato", variable=self.livello_var, value="Avanzato")
         r3.grid(row=2, column=4, sticky='w')
 
 
@@ -141,12 +147,17 @@ class SchedaAllenamentoApp:
         macchinario_widgets = []
 
         def make_callback(row_idx):
-            def update_numero(event=None):
-                selected_name = macchinario_widgets[row_idx].get()
-                numero = ATTREZZI_MAP.get(selected_name.strip(), "")
+            def callback(event=None):
+                selected_name = macchinario_widgets[row_idx].get().strip()
+                info = ATTREZZI_MAP.get(selected_name, {})
+                numero = info.get("Numero", "")
+                muscolo = info.get("MuscoliCoinvolti", "")
                 self.entries[row_idx][1].delete(0, tk.END)
                 self.entries[row_idx][1].insert(0, numero)
-            return update_numero
+                self.entries[row_idx][2].delete(0, tk.END)
+                self.entries[row_idx][2].insert(0, muscolo)
+            return callback
+
 
         NUM_RIGHE = 20  # puoi aumentarlo se vuoi più righe
 
@@ -178,9 +189,9 @@ class SchedaAllenamentoApp:
 
     def salva_pdf(self):
         nome_atleta = self.nome_entry.get().strip()
+        cognome_atleta = self.cognome_entry.get().strip()
         data = self.data_entry.get().strip()
         titolo = self.titolo_combobox.get().strip()
-        peso = self.peso_entry.get().strip()
 
          # === Validazione dati ===
         if not nome_atleta:
@@ -209,7 +220,7 @@ class SchedaAllenamentoApp:
             y = page_height - img_height - 40  # margine dall’alto
             c.drawImage(logo, x-5, y, width=img_width, height=img_height, mask='auto')
         except Exception as e:
-            print(f"Errore caricamento logo: {e}")
+            print(f"[ATTENZIONE] Errore caricamento logo: {e}")
 
         # === testata ===
         y = page_height - 150
@@ -224,8 +235,8 @@ class SchedaAllenamentoApp:
 
         # === Tabella esercizi ===
         headers = ["n.", "Macchinario", "Muscoli", "Serie", "Recup."]
-        x_positions = [50, 80, 255, 345, 435]
-        c.setFont("Helvetica-Bold", 15)
+        x_positions = [50, 80, 255, 365, 455]
+        c.setFont("Helvetica-Bold", 13)
         for x, h in zip(x_positions, headers):
             c.drawString(x, y, h)
         y -= 20
@@ -272,11 +283,13 @@ class SchedaAllenamentoApp:
 if __name__ == "__main__":
     ATTREZZI = [a["Nome"] for a in att.__dict__.values() if isinstance(a, dict) and "Nome" in a]
     ATTREZZI_MAP = {
-        a["Nome"]: a["Numero"]
+        a["Nome"]: {
+            "Numero": a["Numero"],
+            "MuscoliCoinvolti": a["MuscoliCoinvolti"]
+        }
         for a in att.__dict__.values()
-        if isinstance(a, dict) and "Nome" in a and "Numero" in a
+        if isinstance(a, dict) and "Nome" in a and "Numero" in a and "MuscoliCoinvolti" in a
     }
-
     TIPI_SCHEDA_PER_OBIETTIVO = {
         k.replace("_", " "): v
         for k, v in ob.__dict__.items()

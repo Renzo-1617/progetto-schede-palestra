@@ -1,0 +1,10 @@
+
+    -   Dividere gli esercizi per muscolo al fine di poter scegliere tot. esercizi per muscolo alla creazione della scheda    DIFF: 8
+    -   Aggiungere + caselle alla finestra (x ora sono 20)       DIFF: 0
+    -   Permettere la divisione in giorni lasciando una casella vuota       DIFF: 9
+    -   Aggiungere il cognome alla visualizzazione della scheda       DIFF: 2
+    -   Automatizzare il salvataggio del file da chiamarsi "[Cognome]_[Nome]_[N°scheda]", senza bisogno di input umano    DIFF: 4
+        - il file va dentro una cartella "[Cognome]_[Nome]" che sarà dentro la cartella "[Iniziale Cognome]" che sarà dentro la cartella "schede" (se una di queste manca, si crea in automatico)   DIFF: 2.5
+    -   Migliorare esteticamente la scheda visualizzata       DIFF: 9
+
+    DIFF da 0 a 10 (personalmente) 

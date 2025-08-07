@@ -6,28 +6,35 @@ import random
 def filtra_esercizi(pool, obiettivo, tipo_scheda, sesso, livello):
     livello_compatibile_set = livelli_compatibili(livello)
 
+    # Ottieni dinamicamente la lista associata all'obiettivo
+    lista_obiettivo = getattr(ob, obiettivo.replace(" ", "_").lower(), [])
+    if not lista_obiettivo:
+        print(f"[ATTENZIONE] Nessuna lista_obiettivo trovata per '{obiettivo}'")
+
     for nome_attr in dir(attrezzi):
         attrezzo = getattr(attrezzi, nome_attr)
 
         if isinstance(attrezzo, dict):
-            sesso_compatibile = (
-                attrezzo.get("SessoConsigliato", "") == sesso
-                or attrezzo.get("SessoConsigliato", "") == "E"
-            )
-            livello_compatibile = (
-                attrezzo.get("Livello consigliato", "").lower() in livello_compatibile_set
-            )
+            # Recupera i valori necessari, gestendo assenze
+            sesso_cons = attrezzo.get("SessoConsigliato", "E")
+            livello_cons = attrezzo.get("LivelloConsigliato", "").lower()
 
-            lista_obiettivo = getattr(ob, obiettivo, [])
-            print ("ye")
-            print(f"[DEBUG] Obiettivo: {obiettivo} => lista_obiettivo: {lista_obiettivo}")
-            print(f"[DEBUG] TipoDiAllenamento attrezzo: {attrezzo.get('TipoDiAllenamento', [])}")
+            # Controlli di compatibilità
+            sesso_compatibile = sesso_cons == sesso or sesso_cons == "E"
+            livello_compatibile = livello_cons in livello_compatibile_set
 
-            if any(tipo in attrezzo.get("TipoDiAllenamento", []) for tipo in lista_obiettivo):
-                print ("yeee")
+            # Appiattisci TipoDiAllenamento (se è lista di liste)
+            tipo_di_allenamento_raw = attrezzo.get("TipoDiAllenamento", [])
+            tipi_attrezzo = [
+                item for sublist in tipo_di_allenamento_raw if isinstance(sublist, list)
+                for item in sublist
+            ] if any(isinstance(el, list) for el in tipo_di_allenamento_raw) else tipo_di_allenamento_raw
+
+            # Verifica se uno dei tipi obiettivo è presente
+            if any(tipo in tipi_attrezzo for tipo in lista_obiettivo):
                 if sesso_compatibile and livello_compatibile:
                     pool.append(attrezzo)
-                    print("yeeeee")
+
     return pool
 
 #def raggruppa_per_muscoli(esercizi):
@@ -147,7 +154,7 @@ def genera_scheda(sesso, obiettivo, tipo_scheda, livello):
     scheda = []
 
     for i, items in enumerate(pool):
-        print("ciao")
+        print("[FUNZIONA]")
 
     return pool
 
@@ -156,4 +163,4 @@ if __name__ == "__main__":
     
     print("Attrezzi selezionati:")
     for at in a:
-        print(f"- {at['Nome']} (Livello: {at['Livello consigliato']}, Sesso consigliato: {at['SessoConsigliato']})")
+        print(f"- {at['Nome']} (Livello: {at['LivelloConsigliato']}, Sesso consigliato: {at['SessoConsigliato']})")

@@ -33,3 +33,31 @@ def formatta_data_live(self, event=None):
         self.nascita_entry = tk.Entry(root, width=15)
         self.nascita_entry.grid(row=2, column=1, padx=0, pady=5)
         self.nascita_entry.bind("<KeyRelease>", self.formatta_data_live)
+
+
+def filtra_esercizi(pool, obiettivo, tipo_scheda, sesso, livello):
+    livello_compatibile_set = livelli_compatibili(livello)
+
+    for nome_attr in dir(attrezzi):
+        attrezzo = getattr(attrezzi, nome_attr)
+
+        if isinstance(attrezzo, dict):
+            sesso_compatibile = (
+                attrezzo.get("SessoConsigliato", "") == sesso
+                or attrezzo.get("SessoConsigliato", "") == "E"
+            )
+            livello_compatibile = (
+                attrezzo.get("LivelloConsigliato", "").lower() in livello_compatibile_set
+            )
+
+            lista_obiettivo = getattr(ob, obiettivo, [])
+            print ("ye")
+            print(f"[DEBUG] Obiettivo: {obiettivo} => lista_obiettivo: {lista_obiettivo}")
+            print(f"[DEBUG] TipoDiAllenamento attrezzo: {attrezzo.get('TipoDiAllenamento', [])}")
+
+            if any(tipo in attrezzo.get("TipoDiAllenamento", []) for tipo in lista_obiettivo):
+                print ("yeee")
+                if sesso_compatibile and livello_compatibile:
+                    pool.append(attrezzo)
+                    print("yeeeee")
+    return pool

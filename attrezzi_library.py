@@ -6,7 +6,7 @@ Pulley_Machine_1 = {
     "Numero": 1,
     "MuscoliCoinvolti": m.schiena[1],
     "SessoConsigliato": "E",
-    "Livello consigliato": "Intermedio",  # "Principiante" o "Intermedio", "Avanzato"
+    "LivelloConsigliato": "Intermedio",  # "Principiante" o "Intermedio", "Avanzato"
     "TipoDiAllenamento": [ob.incremento_forza, ob.incremento_massa, ob.mantenimento]
 }
 
@@ -15,7 +15,7 @@ Pulley_Machine_2 = {
     "Numero": 1,
     "MuscoliCoinvolti": m.schiena[1],
     "SessoConsigliato": "E",
-    "Livello consigliato": "Avanzato",  
+    "LivelloConsigliato": "Avanzato",  
     "TipoDiAllenamento": [ob.incremento_forza, ob.incremento_massa, ob.mantenimento]
 }
 
@@ -24,7 +24,7 @@ Vertical_Traction = {
     "Numero": 2,
     "MuscoliCoinvolti": m.schiena[1],
     "SessoConsigliato": "E",
-    "Livello consigliato": "Principiante",  
+    "LivelloConsigliato": "Principiante",  
     "TipoDiAllenamento": [ob.condizioni_generali, ob.definizione, ob.incremento_forza, ob.incremento_massa, ob.mantenimento, ob.recupero_da_infortunio]
 }
 
@@ -33,7 +33,7 @@ Lat_Machine_1 = {
     "Numero": 3,
     "MuscoliCoinvolti": m.schiena[1],
     "SessoConsigliato": "E",
-    "Livello consigliato": "Intermedio",  
+    "LivelloConsigliato": "Intermedio",  
     "TipoDiAllenamento": [ob.condizioni_generali, ob.incremento_forza, ob.incremento_massa, ob.mantenimento, ob.recupero_da_infortunio]
 }
 
@@ -42,7 +42,7 @@ Lat_Machine_2 = { # allenamento raro
     "Numero": 3,
     "MuscoliCoinvolti": m.schiena[1],
     "SessoConsigliato": "M",
-    "Livello consigliato": "Avanzato",  
+    "LivelloConsigliato": "Avanzato",  
     "TipoDiAllenamento": [ob.incremento_forza, ob.incremento_massa, ob.mantenimento]
 }
 
@@ -51,7 +51,7 @@ Pectoral = {
     "Numero": 4,
     "MuscoliCoinvolti": m.petto[1],
     "SessoConsigliato": "E",
-    "Livello consigliato": "Intermedio",  
+    "LivelloConsigliato": "Intermedio",  
     "TipoDiAllenamento": [ob.condizioni_generali, ob.definizione, ob.incremento_forza, ob.incremento_massa, ob.mantenimento]
 }
 
@@ -60,7 +60,7 @@ Shoulder_1 = {
     "Numero": 5,
     "MuscoliCoinvolti": m.spalle[2],
     "SessoConsigliato": "E",
-    "Livello consigliato": "Intermedio",  
+    "LivelloConsigliato": "Intermedio",  
     "TipoDiAllenamento": [ob.condizioni_generali, ob.definizione, ob.incremento_forza, ob.incremento_massa, ob.mantenimento]
 }
 
@@ -69,7 +69,7 @@ Shoulder_2 = {
     "Numero": 5,
     "MuscoliCoinvolti": m.spalle[2],
     "SessoConsigliato": "E",
-    "Livello consigliato": "Principiante",  
+    "LivelloConsigliato": "Principiante",  
     "TipoDiAllenamento": [ob.condizioni_generali, ob.definizione, ob.incremento_forza, ob.incremento_massa, ob.mantenimento]
 }
 
@@ -78,7 +78,7 @@ Delts_Machine = {
     "Numero": 6,
     "MuscoliCoinvolti": m.spalle[1],
     "SessoConsigliato": "E",
-    "Livello consigliato": "Principiante",  
+    "LivelloConsigliato": "Principiante",  
     "TipoDiAllenamento": [ob.condizioni_generali, ob.definizione, ob.incremento_forza, ob.incremento_massa, ob.mantenimento]
 }
 
@@ -87,7 +87,7 @@ Reverse_Fly = {
     "Numero": 7,
     "MuscoliCoinvolti": m.spalle[4][1][2],
     "SessoConsigliato": "E",
-    "Livello consigliato": "Intermedio",  
+    "LivelloConsigliato": "Intermedio",  
     "TipoDiAllenamento":  [ob.condizioni_generali, ob.mantenimento, ob.recupero_da_infortunio]
 }
 
@@ -97,7 +97,7 @@ Adduttor_Machine = {
     "Numero": 8,
     "MuscoliCoinvolti": m.gambe[6],
     "SessoConsigliato": "F",
-    "Livello consigliato": "Principiante",  
+    "LivelloConsigliato": "Principiante",  
     "TipoDiAllenamento":  [ob.condizioni_generali, ob.definizione, ob.mantenimento]
 }
 
@@ -107,7 +107,7 @@ Abductor_Machine = {
     "Numero": 9,
     "MuscoliCoinvolti": m.gambe[5],
     "SessoConsigliato": "E",
-    "Livello consigliato": "Principiante",  
+    "LivelloConsigliato": "Principiante",  
     "TipoDiAllenamento":  [ob.condizioni_generali, ob.definizione, ob.mantenimento]
 }
 
@@ -117,7 +117,7 @@ Leg_Curl_Seduto = {
     "Numero": 10,
     "MuscoliCoinvolti": m.gambe[2],
     "SessoConsigliato": "E",
-    "Livello consigliato": "Principiante",  
+    "LivelloConsigliato": "Principiante",  
     "TipoDiAllenamento": [ob.condizioni_generali, ob.definizione, ob.mantenimento, ob.recupero_da_infortunio]
 }
 
@@ -126,7 +126,7 @@ Leg_Extension = {
     "Numero": 11,
     "MuscoliCoinvolti": m.gambe[1],
     "SessoConsigliato": "E",
-    "Livello consigliato": "Principiante",  
+    "LivelloConsigliato": "Principiante",  
     "TipoDiAllenamento": [ob.condizioni_generali, ob.incremento_forza, ob.incremento_massa, ob.definizione, ob.mantenimento, ob.recupero_da_infortunio]
 }
 
@@ -135,7 +135,7 @@ Combinata_1 = {
     "Numero": 12,
     "MuscoliCoinvolti": m.core[1],
     "SessoConsigliato": "E",
-    "Livello consigliato": "Avanzato",
+    "LivelloConsigliato": "Avanzato",
     "TipoDiAllenamento": [ob.incremento_forza, ob.incremento_massa, ob.definizione, ob.mantenimento]
 }
 
@@ -144,7 +144,7 @@ Combinata_2 = {
     "Numero": 12,
     "MuscoliCoinvolti": m.braccia[3],
     "SessoConsigliato": "M",
-    "Livello consigliato": "Avanzato",  
+    "LivelloConsigliato": "Avanzato",  
     "TipoDiAllenamento": [ob.incremento_forza, ob.incremento_massa, ob.mantenimento]
 }
 
@@ -153,7 +153,7 @@ Combinata_3 = {
     "Numero": 12,
     "MuscoliCoinvolti": m.schiena[1],
     "SessoConsigliato": "M",
-    "Livello consigliato": "Avanzato",  
+    "LivelloConsigliato": "Avanzato",  
     "TipoDiAllenamento": [ob.incremento_forza, ob.incremento_massa, ob.mantenimento]
 }
 
@@ -162,7 +162,7 @@ Leg_Curl_Prono = {
     "Numero": 13,
     "MuscoliCoinvolti": m.gambe[2],
     "SessoConsigliato": "E",
-    "Livello consigliato": "Intermedio",  
+    "LivelloConsigliato": "Intermedio",  
     "TipoDiAllenamento": [ob.incremento_forza, ob.incremento_massa, ob.definizione, ob.mantenimento]
 }
 
@@ -171,7 +171,7 @@ GHD_Bench = {
     "Numero": 14,
     "MuscoliCoinvolti": m.schiena[3],
     "SessoConsigliato": "E",
-    "Livello consigliato": "Avanzato",  
+    "LivelloConsigliato": "Avanzato",  
     "TipoDiAllenamento": [ob.incremento_forza, ob.incremento_massa, ob.definizione, ob.mantenimento]
 }
 
@@ -180,7 +180,7 @@ Calf_Machine = {
     "Numero": 15,
     "MuscoliCoinvolti": m.gambe[3],
     "SessoConsigliato": "M",
-    "Livello consigliato": "Intermedio",  
+    "LivelloConsigliato": "Intermedio",  
     "TipoDiAllenamento": [ob.incremento_forza, ob.incremento_massa, ob.definizione, ob.mantenimento]
 }
 
@@ -189,7 +189,7 @@ IperExtension_1 = {
     "Numero": 16,
     "MuscoliCoinvolti": m.schiena[3],
     "SessoConsigliato": "E",
-    "Livello consigliato": "Principiante",  
+    "LivelloConsigliato": "Principiante",  
     "TipoDiAllenamento": [ob.condizioni_generali, ob.incremento_forza, ob.incremento_massa, ob.definizione, ob.mantenimento, ob.recupero_da_infortunio]
 }
 
@@ -198,7 +198,7 @@ IperExtension_2 = {
     "Numero": 16,
     "MuscoliCoinvolti": m.core[3],
     "SessoConsigliato": "E",
-    "Livello consigliato": "Principiante",  
+    "LivelloConsigliato": "Principiante",  
     "TipoDiAllenamento": [ob.condizioni_generali, ob.incremento_forza, ob.incremento_massa, ob.definizione, ob.mantenimento]
 }
 
@@ -207,7 +207,7 @@ Abdominal = {
     "Numero": 17,
     "MuscoliCoinvolti": m.core[2],
     "SessoConsigliato": "E",
-    "Livello consigliato": "Principiante",  
+    "LivelloConsigliato": "Principiante",  
     "TipoDiAllenamento": [ob.condizioni_generali, ob.incremento_forza, ob.incremento_massa, ob.definizione, ob.mantenimento, ob.recupero_da_infortunio]
 }
 
@@ -216,7 +216,7 @@ Panca_Crunch_1 = {
     "Numero": 18,
     "MuscoliCoinvolti": m.core[2],
     "SessoConsigliato": "E",
-    "Livello consigliato": "Principiante",  
+    "LivelloConsigliato": "Principiante",  
     "TipoDiAllenamento": [ob.condizioni_generali, ob.incremento_forza, ob.incremento_massa, ob.definizione, ob.mantenimento]
 }
 
@@ -225,7 +225,7 @@ Panca_Crunc_2 = {
     "Numero": 18,
     "MuscoliCoinvolti": m.core[1],
     "SessoConsigliato": "E",
-    "Livello consigliato": "Avanzato",
+    "LivelloConsigliato": "Avanzato",
     "TipoDiAllenamento": [ob.condizioni_generali, ob.incremento_forza, ob.incremento_massa, ob.definizione, ob.mantenimento]
 }
 
@@ -234,7 +234,7 @@ Panca_T_Bar = {
     "Numero": 19,
     "MuscoliCoinvolti": m.schiena[1],
     "SessoConsigliato": "M",
-    "Livello consigliato": "Intermedio",  
+    "LivelloConsigliato": "Intermedio",  
     "TipoDiAllenamento": [ob.incremento_forza, ob.incremento_massa, ob.mantenimento]
 
 }
@@ -244,7 +244,7 @@ Cavi_Doppi_1 = {
     "Numero": 20,
     "MuscoliCoinvolti": m.petto[1],
     "SessoConsigliato": "M",
-    "Livello consigliato": "Intermedio",  
+    "LivelloConsigliato": "Intermedio",  
     "TipoDiAllenamento": [ob.incremento_forza, ob.incremento_massa, ob.definizione, ob.mantenimento]
 }
 
@@ -253,7 +253,7 @@ Cavi_Doppi_2 = {
     "Numero": 20,
     "MuscoliCoinvolti": m.petto[2], #petto alto
     "SessoConsigliato": "M",
-    "Livello consigliato": "Avanzato",  
+    "LivelloConsigliato": "Avanzato",  
     "TipoDiAllenamento": [ob.incremento_forza, ob.incremento_massa, ob.definizione, ob.mantenimento]
 }
 
@@ -262,7 +262,7 @@ Cavi_Doppi_3 = {
     "Numero": 20,
     "MuscoliCoinvolti": m.spalle[2], #deltoidi
     "SessoConsigliato": "M",
-    "Livello consigliato": "Avanzato",  
+    "LivelloConsigliato": "Avanzato",  
     "TipoDiAllenamento": [ob.incremento_forza, ob.incremento_massa, ob.definizione, ob.mantenimento]
 
 }
@@ -272,7 +272,7 @@ Cavi_Doppi_4 = {
     "Numero": 20,
     "MuscoliCoinvolti": m.spalle[3], #deltoidi posteriori
     "SessoConsigliato": "M",
-    "Livello consigliato": "Avanzato",  
+    "LivelloConsigliato": "Avanzato",  
     "TipoDiAllenamento": [ob.incremento_forza, ob.incremento_massa, ob.definizione, ob.mantenimento]
 
 }
@@ -282,7 +282,7 @@ Cavi_Doppi_5 = {
     "Numero": 20,
     "MuscoliCoinvolti": m.braccia[2],
     "SessoConsigliato": "M",
-    "Livello consigliato": "Avanzato",  
+    "LivelloConsigliato": "Avanzato",  
     "TipoDiAllenamento": [ob.incremento_forza, ob.incremento_massa, ob.definizione, ob.mantenimento]
 
 }
@@ -292,7 +292,7 @@ Panca_Piana = {
     "Numero": 21,
     "MuscoliCoinvolti": m.petto[1],
     "SessoConsigliato": "M",
-    "Livello consigliato": "Intermedio",  
+    "LivelloConsigliato": "Intermedio",  
     "TipoDiAllenamento": [ob.incremento_forza, ob.incremento_massa, ob.definizione, ob.mantenimento]
 
 }
@@ -302,7 +302,7 @@ Abduttor_Non_Seduto = {
     "Numero": 22,
     "MuscoliCoinvolti": m.gambe[4],
     "SessoConsigliato": "E",
-    "Livello consigliato": "Intermedio",  
+    "LivelloConsigliato": "Intermedio",  
     "TipoDiAllenamento": [ob.incremento_forza, ob.incremento_massa, ob.definizione, ob.mantenimento]
 
 }
@@ -312,7 +312,7 @@ Hip_Thrust = {
     "Numero": 23,
     "MuscoliCoinvolti": m.gambe[4],
     "SessoConsigliato": "E",
-    "Livello consigliato": "intermedio",  
+    "LivelloConsigliato": "intermedio",  
     "TipoDiAllenamento": [ob.incremento_forza, ob.incremento_massa, ob.definizione, ob.mantenimento]
 }
 
@@ -321,7 +321,7 @@ Panca_Scot = {
     "Numero": 24,
     "MuscoliCoinvolti": m.braccia[2],
     "SessoConsigliato": "M",
-    "Livello consigliato": "Intermedio",  
+    "LivelloConsigliato": "Intermedio",  
     "TipoDiAllenamento": [ob.incremento_forza, ob.incremento_massa, ob.definizione, ob.mantenimento]
 
 }
@@ -331,7 +331,7 @@ Panca_Multifunzione_1 = {
     "Numero": 25,
     "MuscoliCoinvolti": m.petto[1],
     "SessoConsigliato": "E",
-    "Livello consigliato": "Principiante",  
+    "LivelloConsigliato": "Principiante",  
     "TipoDiAllenamento": [ob.condizioni_generali ,ob.incremento_forza, ob.incremento_massa, ob.definizione, ob.mantenimento]
 }
 
@@ -340,7 +340,7 @@ Panca_Multifunzione_2 = {
     "Numero": 25,
     "MuscoliCoinvolti": m.spalle[2],
     "SessoConsigliato": "E",
-    "Livello consigliato": "Intermedio",  
+    "LivelloConsigliato": "Intermedio",  
     "TipoDiAllenamento": [ob.condizioni_generali ,ob.incremento_forza, ob.incremento_massa, ob.definizione, ob.mantenimento]
 }
 
@@ -349,7 +349,7 @@ Panca_Multifunzione_3 = {
     "Numero": 25,
     "MuscoliCoinvolti": m.spalle[2],
     "SessoConsigliato": "E",
-    "Livello consigliato": "Intermedio",  
+    "LivelloConsigliato": "Intermedio",  
     "TipoDiAllenamento": [ob.incremento_forza, ob.incremento_massa, ob.definizione, ob.mantenimento]
 }
 
@@ -358,7 +358,7 @@ Panca_Multifunzione_4 = {
     "Numero": 25,
     "MuscoliCoinvolti": m.spalle[3],
     "SessoConsigliato": "E",
-    "Livello consigliato": "Intermedio",
+    "LivelloConsigliato": "Intermedio",
     "TipoDiAllenamento": [ob.incremento_forza, ob.incremento_massa, ob.definizione, ob.mantenimento, ob.recupero_da_infortunio]
 }
 
@@ -367,7 +367,7 @@ Panca_Multifunzione_5 = {
     "Numero": 25,
     "MuscoliCoinvolti": m.petto[2],
     "SessoConsigliato": "E",
-    "Livello consigliato": "Intermedio",  
+    "LivelloConsigliato": "Intermedio",  
     "TipoDiAllenamento": [ob.incremento_forza, ob.incremento_massa, ob.definizione, ob.mantenimento]
 }
 
@@ -376,7 +376,7 @@ Panca_Multifunzione_6 = {
     "Numero": 25,
     "MuscoliCoinvolti": m.schiena[1],
     "SessoConsigliato": "E",
-    "Livello consigliato": "Intermedio",
+    "LivelloConsigliato": "Intermedio",
     "TipoDiAllenamento": [ob.incremento_forza, ob.incremento_massa, ob.definizione, ob.mantenimento]
 }
 
@@ -385,7 +385,7 @@ Panca_Multifunzione_7 = {
     "Numero": 25,
     "MuscoliCoinvolti": m.braccia[3],
     "SessoConsigliato": "E",
-    "Livello consigliato": "Principiante",
+    "LivelloConsigliato": "Principiante",
     "TipoDiAllenamento": [ob.condizioni_generali ,ob.incremento_forza, ob.incremento_massa, ob.definizione, ob.mantenimento]
 }
 
@@ -394,7 +394,7 @@ Panca_Multifunzione_8 = {
     "Numero": 25,
     "MuscoliCoinvolti": m.braccia[2], #bicipiti
     "SessoConsigliato": "E",
-    "Livello consigliato": "Principiante",
+    "LivelloConsigliato": "Principiante",
     "TipoDiAllenamento": [ob.condizioni_generali, ob.incremento_forza, ob.incremento_massa, ob.definizione, ob.mantenimento, ob.recupero_da_infortunio]
 }
 
@@ -403,7 +403,7 @@ Panca_Multifunzione_9 = {
     "Numero": 25,
     "MuscoliCoinvolti": m.petto[2], #pettorale
     "SessoConsigliato": "E",
-    "Livello consigliato": "Principiante",
+    "LivelloConsigliato": "Principiante",
     "TipoDiAllenamento": [ob.condizioni_generali, ob.incremento_forza, ob.incremento_massa, ob.definizione, ob.mantenimento, ob.recupero_da_infortunio]
 }
 
@@ -412,7 +412,7 @@ Hack_Squat = {
     "Numero": 26,
     "MuscoliCoinvolti": m.gambe[0],
     "SessoConsigliato": "E",
-    "Livello consigliato": "Intermedio",  
+    "LivelloConsigliato": "Intermedio",  
     "TipoDiAllenamento": [ob.condizioni_generali, ob.incremento_forza, ob.incremento_massa, ob.definizione, ob.mantenimento, ob.recupero_da_infortunio]
 }
 
@@ -421,7 +421,7 @@ Pressa_Obliqua = {
     "Numero": 27,
     "MuscoliCoinvolti": m.gambe[0],
     "SessoConsigliato": "E",
-    "Livello consigliato": "Intermedio",  
+    "LivelloConsigliato": "Intermedio",  
     "TipoDiAllenamento": [ob.incremento_forza, ob.incremento_massa, ob.definizione, ob.mantenimento]
 }
 
@@ -430,7 +430,7 @@ Panca_Inclinata = {
     "Numero": 28,
     "MuscoliCoinvolti": m.petto[2],
     "SessoConsigliato": "M",
-    "Livello consigliato": "Intermedio",  
+    "LivelloConsigliato": "Intermedio",  
     "TipoDiAllenamento": [ob.incremento_forza, ob.incremento_massa, ob.definizione, ob.mantenimento]
 }
 
@@ -439,7 +439,7 @@ Deadlift = {
     "Numero": 29,
     "MuscoliCoinvolti": m.gambe[0],
     "SessoConsigliato": "E",
-    "Livello consigliato": "Avanzato",  
+    "LivelloConsigliato": "Avanzato",  
     "TipoDiAllenamento": [ob.incremento_forza, ob.incremento_massa, ob.definizione, ob.mantenimento]
 }
 
@@ -448,7 +448,7 @@ Pressa_1 = {
     "Numero": 30,
     "MuscoliCoinvolti": m.gambe[0],
     "SessoConsigliato": "E",
-    "Livello consigliato": "Principiante",  
+    "LivelloConsigliato": "Principiante",  
     "TipoDiAllenamento": [ob.condizioni_generali, ob.incremento_forza, ob.incremento_massa, ob.definizione, ob.mantenimento, ob.recupero_da_infortunio]
 }
 
@@ -457,7 +457,7 @@ Pressa_2 = {
     "Numero": 30,
     "MuscoliCoinvolti": m.gambe[3],
     "SessoConsigliato": "E",
-    "Livello consigliato": "Principiante",  
+    "LivelloConsigliato": "Principiante",  
     "TipoDiAllenamento": [ob.condizioni_generali, ob.incremento_forza, ob.incremento_massa, ob.definizione, ob.mantenimento, ob.recupero_da_infortunio]
 }
 
@@ -466,7 +466,7 @@ Omnia_1 = {
     "Numero": 31,
     "MuscoliCoinvolti": m.schiena[1], #dorsali
     "SessoConsigliato": "E",
-    "Livello consigliato": "Avanzato",  
+    "LivelloConsigliato": "Avanzato",  
     "TipoDiAllenamento": [ob.incremento_forza, ob.incremento_massa, ob.mantenimento]
 }
 
@@ -475,7 +475,7 @@ Omnia_2 = {
     "Numero": 31,
     "MuscoliCoinvolti": m.schiena[1], #dorsali
     "SessoConsigliato": "E",
-    "Livello consigliato": "Avanzato",  
+    "LivelloConsigliato": "Avanzato",  
     "TipoDiAllenamento": [ob.incremento_forza, ob.incremento_massa, ob.mantenimento]
 }
 
@@ -484,7 +484,7 @@ Omnia_3 = {
     "Numero": 31,
     "MuscoliCoinvolti": m.petto[1], #pettorale
     "SessoConsigliato": "E",
-    "Livello consigliato": "Avanzato",  
+    "LivelloConsigliato": "Avanzato",  
     "TipoDiAllenamento": [ob.incremento_forza, ob.incremento_massa, ob.mantenimento]
 }
 
@@ -493,7 +493,7 @@ Omnia_4 = {
     "Numero": 31,
     "MuscoliCoinvolti": m.gambe[0], #arti inferiori
     "SessoConsigliato": "E",
-    "Livello consigliato": "Avanzato",  
+    "LivelloConsigliato": "Avanzato",  
     "TipoDiAllenamento": [ob.incremento_forza, ob.incremento_massa, ob.definizione, ob.mantenimento]
 }
 
@@ -502,7 +502,7 @@ Omnia_5 = {
     "Numero": 31,
     "MuscoliCoinvolti": m.core[3], #obliqui
     "SessoConsigliato": "E",
-    "Livello consigliato": "Principiante",  
+    "LivelloConsigliato": "Principiante",  
     "TipoDiAllenamento": [ob.condizioni_generali, ob.incremento_forza, ob.incremento_massa, ob.definizione, ob.mantenimento, ob.recupero_da_infortunio]
 }
 
@@ -511,7 +511,7 @@ Runner = {
     "Numero": 32,
     "MuscoliCoinvolti": m.altro[0],
     "SessoConsigliato": "E",
-    "Livello consigliato": "Principiante",  
+    "LivelloConsigliato": "Principiante",  
     "TipoDiAllenamento": [ob.condizioni_generali, ob.incremento_forza, ob.incremento_massa, ob.definizione, ob.mantenimento, ob.cardiocircolatorio, ob.recupero_da_infortunio]
 }
 
@@ -520,7 +520,7 @@ Bike = {
     "Numero": 33,
     "MuscoliCoinvolti": m.altro[0],
     "SessoConsigliato": "E",
-    "Livello consigliato": "Principiante",  
+    "LivelloConsigliato": "Principiante",  
     "TipoDiAllenamento": [ob.condizioni_generali, ob.incremento_forza, ob.incremento_massa, ob.definizione, ob.mantenimento, ob.cardiocircolatorio, ob.recupero_da_infortunio]
 }
 
@@ -529,7 +529,7 @@ Cavi_Singoli_1 = {
     "Numero": 34,
     "MuscoliCoinvolti": m.braccia[3], # tricipite
     "SessoConsigliato": "E",
-    "Livello consigliato": "Principiante",  
+    "LivelloConsigliato": "Principiante",  
     "TipoDiAllenamento": [ob.condizioni_generali, ob.incremento_forza, ob.incremento_massa, ob.definizione, ob.mantenimento, ob.recupero_da_infortunio]
 }
 
@@ -538,7 +538,7 @@ Cavi_Singoli_2 = {
     "Numero": 34,
     "MuscoliCoinvolti": m.braccia[2], # bicipiti
     "SessoConsigliato": "E",
-    "Livello consigliato": "Pincipiante",  
+    "LivelloConsigliato": "Pincipiante",  
     "TipoDiAllenamento": [ob.condizioni_generali, ob.definizione, ob.incremento_forza, ob.incremento_massa, ob.mantenimento, ob.recupero_da_infortunio]
 }
 
@@ -547,7 +547,7 @@ Cavi_Singoli_3 = {
     "Numero": 34,
     "MuscoliCoinvolti": m.schiena[1], # dorsale
     "SessoConsigliato": "M",
-    "Livello consigliato": "Intermedio",  
+    "LivelloConsigliato": "Intermedio",  
     "TipoDiAllenamento": [ob.definizione, ob.incremento_forza, ob.incremento_massa, ob.mantenimento]
 }
 
@@ -556,7 +556,7 @@ Cavi_Singoli_4 = {
     "Numero": 34,
     "MuscoliCoinvolti": m.gambe[4], # glutei
     "SessoConsigliato": "F",
-    "Livello consigliato": "Intermedio",  
+    "LivelloConsigliato": "Intermedio",  
     "TipoDiAllenamento": [ob.condizioni_generali, ob.definizione, ob.incremento_forza, ob.incremento_massa, ob.mantenimento, ob.recupero_da_infortunio]
 }
 
@@ -565,7 +565,7 @@ Biceps = {
     "Numero": 35,
     "MuscoliCoinvolti": m.braccia[2],
     "SessoConsigliato": "E",
-    "Livello consigliato": "Intermedio",  
+    "LivelloConsigliato": "Intermedio",  
     "TipoDiAllenamento": [ob.condizioni_generali, ob.definizione, ob.incremento_forza, ob.incremento_massa, ob.mantenimento]
 }
 
@@ -574,7 +574,7 @@ Chest_Press_1 = {
     "Numero": 36,
     "MuscoliCoinvolti": m.petto[1],
     "SessoConsigliato": "E",
-    "Livello consigliato": "Principiante",  
+    "LivelloConsigliato": "Principiante",  
     "TipoDiAllenamento": [ob.condizioni_generali, ob.definizione, ob.incremento_forza, ob.incremento_massa, ob.mantenimento]
 }
 
@@ -583,7 +583,7 @@ Chest_Press_2 = {
     "Numero": 36,
     "MuscoliCoinvolti": m.petto[1],
     "SessoConsigliato": "E",
-    "Livello consigliato": "Principiante",
+    "LivelloConsigliato": "Principiante",
     "TipoDiAllenamento": [ob.condizioni_generali, ob.definizione, ob.incremento_forza, ob.incremento_massa, ob.mantenimento, ob.recupero_da_infortunio]
 }
 
@@ -592,7 +592,7 @@ Low_Row = {
     "Numero": 37,
     "MuscoliCoinvolti": m.schiena[1],
     "SessoConsigliato": "E",
-    "Livello consigliato": "Principiante",  
+    "LivelloConsigliato": "Principiante",  
     "TipoDiAllenamento": [ob.condizioni_generali, ob.definizione, ob.incremento_forza, ob.incremento_massa, ob.mantenimento, ob.recupero_da_infortunio]
 }
 
@@ -601,7 +601,7 @@ MultiPower_1 = {
     "Numero": 38,
     "MuscoliCoinvolti": m.gambe[0], #arti inferiori
     "SessoConsigliato": "E",
-    "Livello consigliato": "Intermedio",  
+    "LivelloConsigliato": "Intermedio",  
     "TipoDiAllenamento": [ob.definizione, ob.incremento_forza, ob.incremento_massa, ob.mantenimento]
 }
 
@@ -610,7 +610,7 @@ MultiPower_2 = {
     "Numero": 38,
     "MuscoliCoinvolti": m.petto[2], #pettorale
     "SessoConsigliato": "E",
-    "Livello consigliato": "Intermedio",  
+    "LivelloConsigliato": "Intermedio",  
     "TipoDiAllenamento": [ob.definizione, ob.incremento_forza, ob.incremento_massa, ob.mantenimento]
 }
 
@@ -619,7 +619,7 @@ MultiPower_3 = {
     "Numero": 38,
     "MuscoliCoinvolti": m.spalle[2], #spalle
     "SessoConsigliato": "E",
-    "Livello consigliato": "Intermedio",  
+    "LivelloConsigliato": "Intermedio",  
     "TipoDiAllenamento": [ob.definizione, ob.incremento_forza, ob.incremento_massa, ob.mantenimento]
 }
 
@@ -628,7 +628,7 @@ Rack_1 = {
     "Numero": 39,
     "MuscoliCoinvolti": m.gambe[0], #arti inferiori
     "SessoConsigliato": "E",
-    "Livello consigliato": "Avanzato",  
+    "LivelloConsigliato": "Avanzato",  
     "TipoDiAllenamento": [ob.definizione, ob.incremento_forza, ob.incremento_massa, ob.mantenimento]
 }
 
@@ -637,7 +637,7 @@ Rack_2 = {
     "Numero": 39,
     "MuscoliCoinvolti": m.gambe[0], #arti inferiori
     "SessoConsigliato": "E",
-    "Livello consigliato": "Avanzato",  
+    "LivelloConsigliato": "Avanzato",  
     "TipoDiAllenamento": [ob.definizione, ob.incremento_forza, ob.incremento_massa, ob.mantenimento]
 }
 
@@ -646,7 +646,7 @@ Skill_Row = {
     "Numero": 40,
     "MuscoliCoinvolti": m.altro[0],
     "SessoConsigliato": "E",
-    "Livello consigliato": "Principiante",  
+    "LivelloConsigliato": "Principiante",  
     "TipoDiAllenamento": [ob.cardiocircolatorio]
 }
 
@@ -655,7 +655,7 @@ Skill_Up = {
     "Numero": 41,
     "MuscoliCoinvolti": m.altro[0],
     "SessoConsigliato": "E",
-    "Livello consigliato": "Principiante",  
+    "LivelloConsigliato": "Principiante",  
     "TipoDiAllenamento": [ob.cardiocircolatorio]
 }
 
@@ -664,7 +664,7 @@ Skill_Mill = {
     "Numero": 42,
     "MuscoliCoinvolti": m.altro[0],
     "SessoConsigliato": "E",
-    "Livello consigliato": "Principiante",  
+    "LivelloConsigliato": "Principiante",  
     "TipoDiAllenamento": [ob.cardiocircolatorio, ob.recupero_da_infortunio]
 }
 
@@ -673,7 +673,7 @@ Scala = {
     "Numero": 43,
     "MuscoliCoinvolti": m.altro[0],
     "SessoConsigliato": "E",
-    "Livello consigliato": "Principiante",  
+    "LivelloConsigliato": "Principiante",  
     "TipoDiAllenamento": [ob.cardiocircolatorio]
 }
 
@@ -682,7 +682,7 @@ Bike_Orizzontale = {
     "Numero": 44,
     "MuscoliCoinvolti": m.altro[0],
     "SessoConsigliato": "E",
-    "Livello consigliato": "Principiante",  
+    "LivelloConsigliato": "Principiante",  
     "TipoDiAllenamento": [ob.cardiocircolatorio, ob.recupero_da_infortunio]
 }
 
@@ -691,7 +691,7 @@ Top = {
     "Numero": 45,
     "MuscoliCoinvolti": m.altro[0],
     "SessoConsigliato": "E",
-    "Livello consigliato": "Principiante",  
+    "LivelloConsigliato": "Principiante",  
     "TipoDiAllenamento": [ob.cardiocircolatorio, ob.recupero_da_infortunio]
 }
 
@@ -700,7 +700,7 @@ Ellittica = {
     "Numero": 46,
     "MuscoliCoinvolti": m.altro[0],
     "SessoConsigliato": "E",
-    "Livello consigliato": "Principiante",  
+    "LivelloConsigliato": "Principiante",  
     "TipoDiAllenamento": [ob.cardiocircolatorio, ob.recupero_da_infortunio]
 }
 
@@ -709,7 +709,7 @@ Vario = {
     "Numero": 47,
     "MuscoliCoinvolti": m.altro[0],
     "SessoConsigliato": "E",
-    "Livello consigliato": "Avanzato",
+    "LivelloConsigliato": "Avanzato",
     "TipoDiAllenamento": [ob.cardiocircolatorio]
 }
 
@@ -718,7 +718,7 @@ Stazione_Cavi_1 = {
     "Numero": 51,
     "MuscoliCoinvolti": m.spalle[5], # riabilitazione spalla
     "SessoConsigliato": "E",
-    "Livello consigliato": "Principiante",  
+    "LivelloConsigliato": "Principiante",  
     "TipoDiAllenamento": [ob.recupero_da_infortunio]
 }
 
@@ -727,7 +727,7 @@ Stazione_Cavi_2 = {
     "Numero": 51,
     "MuscoliCoinvolti": m.spalle[5], # riabilitazione spalla
     "SessoConsigliato": "E",
-    "Livello consigliato": "Principiante",  
+    "LivelloConsigliato": "Principiante",  
     "TipoDiAllenamento": [ob.recupero_da_infortunio]
 }
 
@@ -736,7 +736,7 @@ Stazione_Cavi_3 = {
     "Numero": 51,
     "MuscoliCoinvolti": m.spalle[5], # riabilitazione spalla
     "SessoConsigliato": "E",
-    "Livello consigliato": "Principiante",  
+    "LivelloConsigliato": "Principiante",  
     "TipoDiAllenamento": [ob.recupero_da_infortunio]
 }
 
@@ -745,7 +745,7 @@ Stazione_Cavi_4 = {
     "Numero": 51,
     "MuscoliCoinvolti": m.spalle[5], # riabilitazione spalla
     "SessoConsigliato": "E",
-    "Livello consigliato": "Principiante",  
+    "LivelloConsigliato": "Principiante",  
     "TipoDiAllenamento": [ob.recupero_da_infortunio]
 }
 
@@ -754,7 +754,7 @@ Stazione_Cavi_5 = {
     "Numero": 51,
     "MuscoliCoinvolti": m.braccia[3], # tricipite
     "SessoConsigliato": "E",
-    "Livello consigliato": "Principiante",  
+    "LivelloConsigliato": "Principiante",  
     "TipoDiAllenamento": [ob.condizioni_generali, ob.definizione, ob.incremento_forza, ob.incremento_massa, ob.mantenimento, ob.recupero_da_infortunio]
 }
 
@@ -763,7 +763,7 @@ Stazione_Cavi_6 = {
     "Numero": 51,
     "MuscoliCoinvolti": m.braccia[2], # bicipiti
     "SessoConsigliato": "E",
-    "Livello consigliato": "Principiante",  
+    "LivelloConsigliato": "Principiante",  
     "TipoDiAllenamento": [ob.condizioni_generali, ob.definizione, ob.incremento_forza, ob.incremento_massa, ob.mantenimento, ob.recupero_da_infortunio]
 }
 
@@ -772,7 +772,7 @@ Stazione_Cavi_7 = {
     "Numero": 51,
     "MuscoliCoinvolti": m.gambe[4], # glutei
     "SessoConsigliato": "F",
-    "Livello consigliato": "Intermedio",  
+    "LivelloConsigliato": "Intermedio",  
     "TipoDiAllenamento": [ob.condizioni_generali, ob.definizione, ob.incremento_forza, ob.incremento_massa, ob.mantenimento,ob.recupero_da_infortunio]
 }
 
@@ -781,7 +781,7 @@ Materassino_1 = {
     "Numero": "M",
     "MuscoliCoinvolti": m.core[2], #addom
     "SessoConsigliato": "E",
-    "Livello consigliato": "Principiante",  
+    "LivelloConsigliato": "Principiante",  
     "TipoDiAllenamento": [ob.condizioni_generali, ob.definizione, ob.incremento_forza, ob.incremento_massa, ob.mantenimento, ob.recupero_da_infortunio, ob.cardiocircolatorio]
 }
 
@@ -790,7 +790,7 @@ Materassino_2 = {
     "Numero": "M",
     "MuscoliCoinvolti": m.core[1], #addom
     "SessoConsigliato": "E",
-    "Livello consigliato": "Principiante",  
+    "LivelloConsigliato": "Principiante",  
     "TipoDiAllenamento": [ob.condizioni_generali, ob.definizione, ob.incremento_forza, ob.incremento_massa, ob.mantenimento, ob.recupero_da_infortunio, ob.cardiocircolatorio]
 }
 
@@ -799,7 +799,7 @@ Materassino_3 = {
     "Numero": "M",
     "MuscoliCoinvolti": m.core[3], #obliqui
     "SessoConsigliato": "E",
-    "Livello consigliato": "Principiante",  
+    "LivelloConsigliato": "Principiante",  
     "TipoDiAllenamento": [ob.condizioni_generali, ob.definizione, ob.incremento_forza, ob.incremento_massa, ob.mantenimento, ob.recupero_da_infortunio, ob.cardiocircolatorio]
 }
 
@@ -808,7 +808,7 @@ Materassino_4 = {
     "Numero": "M",
     "MuscoliCoinvolti": m.core[6], #addom
     "SessoConsigliato": "E",
-    "Livello consigliato": "Principiante",  
+    "LivelloConsigliato": "Principiante",  
     "TipoDiAllenamento": [ob.condizioni_generali, ob.definizione, ob.incremento_forza, ob.incremento_massa, ob.mantenimento, ob.recupero_da_infortunio, ob.cardiocircolatorio]
 }
 
@@ -817,7 +817,7 @@ Materassino_5 = {
     "Numero": "M",
     "MuscoliCoinvolti": m.core[6], #addom
     "SessoConsigliato": "E",
-    "Livello consigliato": "Principiante",  
+    "LivelloConsigliato": "Principiante",  
     "TipoDiAllenamento": [ob.condizioni_generali, ob.definizione, ob.incremento_forza, ob.incremento_massa, ob.mantenimento, ob.recupero_da_infortunio, ob.cardiocircolatorio]
 }
 
@@ -826,7 +826,7 @@ Materassino_6 = {
     "Numero": "M",
     "MuscoliCoinvolti": m.core[3], #addom obliqui
     "SessoConsigliato": "E",
-    "Livello consigliato": "Avanzato",  
+    "LivelloConsigliato": "Avanzato",  
     "TipoDiAllenamento": [ob.condizioni_generali, ob.definizione, ob.incremento_forza, ob.incremento_massa, ob.mantenimento]
 }
 
@@ -835,7 +835,7 @@ Materassino_7 = {
     "Numero": "M",
     "MuscoliCoinvolti": m.gambe[4], #glutei
     "SessoConsigliato": "E",
-    "Livello consigliato": "Principiante",  
+    "LivelloConsigliato": "Principiante",  
     "TipoDiAllenamento": [ob.condizioni_generali, ob.definizione, ob.incremento_forza, ob.incremento_massa, ob.mantenimento, ob.recupero_da_infortunio]
 }
 
@@ -844,7 +844,7 @@ Materassino_8 = {
     "Numero": "M",
     "MuscoliCoinvolti": m.gambe[6], # interno coscia
     "SessoConsigliato": "F",
-    "Livello consigliato": "Principiante",  
+    "LivelloConsigliato": "Principiante",  
     "TipoDiAllenamento": [ob.condizioni_generali, ob.definizione, ob.incremento_forza, ob.incremento_massa, ob.mantenimento]
 }
 
@@ -853,7 +853,7 @@ Materassino_9 = {
     "Numero": "M",
     "MuscoliCoinvolti": m.gambe[2], # bicipite femorali
     "SessoConsigliato": "F",
-    "Livello consigliato": "Intermedio",  
+    "LivelloConsigliato": "Intermedio",  
     "TipoDiAllenamento": [ob.condizioni_generali, ob.definizione, ob.incremento_forza, ob.incremento_massa, ob.mantenimento]
 }
 
@@ -862,7 +862,7 @@ Materassino_10 = {
     "Numero": "M",
     "MuscoliCoinvolti": m.core[4], #erettori spinali
     "SessoConsigliato": "E",
-    "Livello consigliato": "Principiante",
+    "LivelloConsigliato": "Principiante",
     "TipoDiAllenamento": [ob.condizioni_generali, ob.recupero_da_infortunio]
 }
 
@@ -871,7 +871,7 @@ In_Piedi_1 = {
     "Numero": "//",
     "MuscoliCoinvolti": m.gambe[0], # arti inferiori
     "SessoConsigliato": "E",
-    "Livello consigliato": "Intermedio",  
+    "LivelloConsigliato": "Intermedio",  
     "TipoDiAllenamento": [ob.definizione, ob.incremento_forza, ob.incremento_massa, ob.mantenimento],
 }
 
@@ -880,7 +880,7 @@ In_Piedi_2 = {
     "Numero": "//",
     "MuscoliCoinvolti": m.gambe[4], #arti inferiori
     "SessoConsigliato": "F",
-    "Livello consigliato": "Intermedio",  
+    "LivelloConsigliato": "Intermedio",  
     "TipoDiAllenamento": [ob.definizione, ob.incremento_forza, ob.incremento_massa, ob.mantenimento]
 }
 
@@ -889,7 +889,7 @@ In_Piedi_3 = {
     "Numero": "//",
     "MuscoliCoinvolti": m.gambe[0], # arti inferiori
     "SessoConsigliato": "E",
-    "Livello consigliato": "Avanzato",  
+    "LivelloConsigliato": "Avanzato",  
     "TipoDiAllenamento": [ob.definizione, ob.incremento_forza, ob.incremento_massa, ob.mantenimento]
 }
 
@@ -898,7 +898,7 @@ In_Piedi_4 = {
     "Numero": "//",
     "MuscoliCoinvolti": m.braccia[2], #bicipite femorale + gluteo (non inserire)
     "SessoConsigliato": "F",
-    "Livello consigliato": "Avanzato",  
+    "LivelloConsigliato": "Avanzato",  
     "TipoDiAllenamento": [ob.definizione, ob.incremento_forza, ob.incremento_massa, ob.mantenimento]
 }
 
@@ -907,6 +907,6 @@ In_Piedi_5 = {
     "Numero": "//",
     "MuscoliCoinvolti": m.altro[2], #controllo muscoli
     "SessoConsigliato": "E",
-    "Livello consigliato": "Intermedio",
+    "LivelloConsigliato": "Intermedio",
     "TipoDiAllenamento": [ob.recupero_da_infortunio]
 }
